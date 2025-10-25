@@ -1,0 +1,22 @@
+{
+  "name": "taller-web-segundo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Proyecto modular que implementa Express, Prisma ORM y Supabase, siguiendo buenas prácticas de arquitectura.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "Yonatan Gabriel Jaraba Rodríguez",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.18.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.18.0"
+  }
+}
